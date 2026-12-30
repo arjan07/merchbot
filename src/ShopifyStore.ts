@@ -323,8 +323,7 @@ export default class ShopifyStore {
   private createComponents(
     product: CollectionProduct,
   ): (
-    | ActionRowBuilder<ButtonBuilder>
-    | ActionRowBuilder<StringSelectMenuBuilder>
+    ActionRowBuilder<ButtonBuilder> | ActionRowBuilder<StringSelectMenuBuilder>
   )[] {
     if (!this.enableCart) {
       return [];
